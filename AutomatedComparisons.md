@@ -1,0 +1,8 @@
+# Automating Data Differencing: Batch Processing
+![Automated Batch Comparisons](https://cloud.githubusercontent.com/assets/6817500/26129702/294f86c4-3a46-11e7-8fb4-67b6c21606ba.png)
+
+This panel displays a summary of all the queries executed so far, one row per comparison. It duplicates the information from the main window detailing the quality of the match, including the total percentage and the individual numbers for added, missing, and changed rows. The match percentages are color-coded here: green indicates a perfect match, yellow indicates 99% or better, and red is used for anything less.
+
+Normally batch processing requires matched queries for the left and right data sources. You may override this using the **Include Orphans** option on the setup form, which then includes all files on both sides matching the file masks. Differencing details are not applicable for such files, so they are grayed out for orphans.
+
+This screen shot also illustrates leveraging another option. The **Flag non-zero** option lets you alter the semantics of the result grid from flagging _differences_ to flagging _any results_ as invalid. That is, instead of running queries that return the “good” data and then compare the left and right data results, you may elect to run queries that return “bad” data. For example, identifying product IDs where the color field references a non-existent color, identifying duplicate records in a table, etc. With a set of queries designed to ferret out bad data, _any_ returned results are invalid. When you enable this option, any non-zero results are flagged on the count columns in orange, as shown.
