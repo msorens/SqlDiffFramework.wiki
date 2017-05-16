@@ -5,8 +5,8 @@
 Maintenance Release
 
 Defect Fixes:
-* Issue # 3: [workitem:3](workitem_3)
-* Issue # 4: [workitem:4](workitem_4)
+* Issue # 3: _Connection Editor's database dropdown may be empty depending upon DB permissions_
+* Issue # 4: _Cannot resolve work item macro, invalid id._
 
 Enhancements:
 * About Box now displays regional and language settings in effect.
@@ -26,7 +26,7 @@ _Very minor updates to the user manual are pending._
 
 Maintenance Release
 
-An embedded user control inadvertently assumed US regional and language settings; with non-US settings the application crashed during startup. (See the "[workitem:1](workitem_1)" issue report)
+An embedded user control inadvertently assumed US regional and language settings; with non-US settings the application crashed during startup.
 _The user manuals are unchanged from the previous release._
 
 ----
