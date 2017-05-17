@@ -3,7 +3,11 @@
 ----
 ## Version 1.0.3.0 Released 2012.04.17
 
-TODO: details...?
+Enhancements:
+* Swapped in enhanced ComboBox for file selectors that now shows the full file paths in a tooltip for each item in the dropdown history list (CleanCode library).
+* Added support for binary field types in a DB result set, overcoming an inherent weakness in the .NET DataGridView control (CleanCode library).
+* Updated from Visual Studio 2008 to 2010.
+* Switched from .NET 2.0 to .NET 3.5 obviating the need for LinqBridge library.
 
 ----
 ## Version 1.0.2.0 Released 2010.06.04
