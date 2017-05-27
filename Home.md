@@ -42,6 +42,5 @@ Unique in database comparison, SDF lets you compare live data--or saved snapshot
 ----
 # Other Resources
 * [[Expanded Feature List|ExpandedFeatureList]]
-* [[Release Note History|ReleaseNotes]]
 * [Articles by Michael Sorens](http://cleancode.sourceforge.net/wwwdoc/articles.html)
 
